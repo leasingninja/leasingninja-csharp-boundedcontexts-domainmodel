@@ -1,7 +1,7 @@
 using NFluent;
 using Xunit;
 
-namespace LeasingNinja.RiskManagement.Domain;
+namespace LeasingNinja.RiskAssessment.Domain;
 
 public class ContractTest
 {

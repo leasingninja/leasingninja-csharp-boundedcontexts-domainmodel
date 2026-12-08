@@ -2,7 +2,7 @@ using static System.Diagnostics.Debug;
 
 using NMolecules.DDD;
 
-namespace LeasingNinja.RiskManagement.Domain;
+namespace LeasingNinja.RiskAssessment.Domain;
 
 [ValueObject]
 public readonly record struct CreditRating(uint Value)

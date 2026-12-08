@@ -4,9 +4,9 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeasingNinja.Sales", "src\L
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeasingNinja.Sales.Test", "tests\LeasingNinja.Sales.Test\LeasingNinja.Sales.Test.csproj", "{B9E5A596-298C-490A-9E25-D10BFCEE2983}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeasingNinja.RiskManagement", "src\LeasingNinja.RiskManagement\LeasingNinja.RiskManagement.csproj", "{47705816-99D5-4C5C-A968-5C0B3C83522C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeasingNinja.RiskAssessment", "src\LeasingNinja.RiskAssessment\LeasingNinja.RiskAssessment.csproj", "{47705816-99D5-4C5C-A968-5C0B3C83522C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeasingNinja.RiskManagement.Test", "tests\LeasingNinja.RiskManagement.Test\LeasingNinja.RiskManagement.Test.csproj", "{7F6B1B14-0E8A-4E23-868F-077FFA98565F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeasingNinja.RiskAssessment.Test", "tests\LeasingNinja.RiskAssessment.Test\LeasingNinja.RiskAssessment.Test.csproj", "{7F6B1B14-0E8A-4E23-868F-077FFA98565F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

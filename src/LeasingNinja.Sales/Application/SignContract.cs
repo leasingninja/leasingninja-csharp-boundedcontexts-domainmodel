@@ -19,6 +19,6 @@ public class SignContract
 
         _contracts.Save(contract);
 
-        //riskmanagementInbox.confirmSignedContract(number.value(), signDate.year(), signDate.month(), signDate.day());
+        //riskassessmentInbox.confirmSignedContract(number.value(), signDate.year(), signDate.month(), signDate.day());
     }
 }
